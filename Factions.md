@@ -1,9 +1,9 @@
-### All Factions
+## All Factions
 
-## Garbage Faction
+### Garbage Faction
 
 Cheap garbage cards. flood enemies
 
-## Expensive Strong Faction
+### Expensive Strong Faction
 
 Expensive cards but very strong
