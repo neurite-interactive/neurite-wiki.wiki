@@ -2,6 +2,6 @@
 
 ## Mechanics
 
-[Core Gameplay](https://github.com/landoffire/lof-gdd/wiki/Gameplay)
+[Core Gameplay](https://github.com/pydsigner/project_thrones/wiki/Gameplay)
 
-[Factions](https://github.com/landoffire/lof-gdd/wiki/Factions)
+[Factions](https://github.com/pydsigner/project_thrones/wiki/Factions)
