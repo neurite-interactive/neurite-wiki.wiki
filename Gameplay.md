@@ -4,6 +4,8 @@ A card game where players have an attack and defense lane for which to play thei
 
 Players will have a limited amount of health points, and each card that makes it through the defense lane to the player will deal damage accordingly.
 
+## Ideas
+
 Income in gold
 
 Board control tied to income?
