@@ -6,7 +6,7 @@ Hive mind, synergies
 
 ### Assimilators
 
-Evolve powers from killing enemy units
+Evolve powers from killing/absorbing enemy units
 
 ### Bunker AI Robots
 
@@ -15,3 +15,11 @@ Very powerful defenses, few strong attacking units
 ### Ascended
 
 Frail humanoids with energy weapons and shields
+
+### The Empire
+
+Human shock troops, commanders boosting performance
+
+### Titans
+
+Silicon-based lifeforms who can join together to produce stronger golems
