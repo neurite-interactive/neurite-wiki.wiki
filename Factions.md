@@ -1,9 +1,17 @@
 ## All Factions
 
-### Garbage Faction
+### Bugs
 
-Cheap garbage cards. flood enemies
+Hive mind, synergies
 
-### Expensive Strong Faction
+### Assimilators
 
-Expensive cards but very strong
+Evolve powers from killing enemy units
+
+### Bunker AI Robots
+
+Very powerful defenses, few strong attacking units
+
+### Ascended
+
+Frail humanoids with energy weapons and shields
