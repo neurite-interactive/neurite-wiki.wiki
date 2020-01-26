@@ -11,3 +11,11 @@ Income in gold
 Board control tied to income?
 
 Multi-tile units?
+
+#### Guilds
+
+Have guilds that give perks to basic currency per win depending on the guilds level. Have a talent tree a guild can progress through.
+
+#### Home Screen
+
+Maybe each player can have a base they can decorate. This adds to the perks and aesthetics each person can buy along with skins. They can get different emblems to hang, different home screens or whatever.
