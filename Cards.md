@@ -49,6 +49,12 @@
 ### Defense
 
 ### Utility
+##Hacker/Cyborg/Androids?
+### Offense
+
+### Defense
+
+### Utility
 ## Neutral 
 
 ### Offense
