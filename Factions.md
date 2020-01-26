@@ -65,7 +65,7 @@ _Grows structures for free on at random intervals. Has spores and bacteria to we
 
 ## Ancients
 
-_Ancient lifeforms on the native planet. They are very... big, or very well adapted. _
+_Ancient lifeforms on the native planet. They are very... big, or very well adapted._
 
 ### Specializations:
 * Faction Perk: Summon a big boi.
