@@ -1,7 +1,16 @@
-### Bugs
+## Bugs
 
-## Offense
- asd
-## Defense
-asd
-### Neutral 
+### Offense
+
+### Defense
+
+### Utility
+
+
+## Neutral 
+
+### Offense
+
+### Defense
+
+### Utility
