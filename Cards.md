@@ -1,7 +1,7 @@
 ### Bugs
 
-##Offense
-asd
-##Defense
+## Offense
+ asd
+## Defense
 asd
 ### Neutral 
