@@ -23,3 +23,8 @@ Human shock troops, commanders boosting performance
 ### Titans
 
 Silicon-based lifeforms who can join together to produce stronger golems
+
+### Plant/Fungus Faction
+
+Grows structures for free on at random intervals. Has spores and bacteria to infect enemies
+
