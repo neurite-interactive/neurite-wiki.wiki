@@ -13,3 +13,7 @@ During special events, if you participate you can get basic and advanced currenc
 
 ### Dungeons/Raids/Mission
 Players can set out on a mission when completed it will give anywhere from a skin or card to basic or advanced currency.
+
+### Player Talent Trees
+
+Have talent trees that don't affect actual game play but instead your rewards outside of game. Ex. The end of one path will get you 10 extra basic currency per win. Or another end of a path will give you 10 advanced currency after every 30 wins.
