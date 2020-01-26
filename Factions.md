@@ -2,7 +2,7 @@
 
 ## Bugs
 
-_Hive mind, generally weak but with good timing and synergy the bugs become a powerful threat. _
+_Hive mind, generally weak but with good timing and synergy the bugs become a powerful threat._
 
 ### Specializations:
 Faction Perk: Only faction that allows for attack units to be built on defense and vice versa.
