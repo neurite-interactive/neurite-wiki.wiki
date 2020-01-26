@@ -73,3 +73,12 @@ _Ancient lifeforms on the native planet. They are very... big, or very well adap
 * Faction Perk:
 
 *** Notes for Ancients. Don't use conventional resources? Instead use summoning techniques, like rituals or meat offerings. Since they are ancient monsters, they probably have no structures for defense. Instead you summon ancients on the defense side that slowly creep up. They don't deal much attack when compared to the attack side. But when they die they give up meat (economy) for the attack side. Kind of like you need to sacrifice something to attack.
+
+## Hacker/Cyborg/Androids?
+
+_Very well adapted to tech, has high disruption._
+
+### Specializations:
+* Faction Perk:
+* Faction Perk:
+* Faction Perk:
