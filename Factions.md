@@ -59,8 +59,8 @@ Faction Perk:
 _Grows structures for free on at random intervals. Has spores and bacteria to weaken enemies_
 
 ### Specializations:
-Faction Perk:
-Faction Perk:
+Faction Perk: Randomly grow a free structure on the battlefield.
+Faction Perk: Randomly create a virus or bacteria to spread every so often.
 Faction Perk:
 
 ## Ancients
@@ -68,7 +68,7 @@ Faction Perk:
 _Ancient lifeforms on the native planet. They are very... big, or very well adapted. _
 
 ### Specializations:
-Faction Perk:
+Faction Perk: Summon a big boi.
 Faction Perk:
 Faction Perk:
 
