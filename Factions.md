@@ -14,9 +14,9 @@ _Hive mind, generally weak but with good timing and synergy the bugs become a po
 _Evolve powers from killing/absorbing enemy units_
 
 ### Specializations:
-* Faction Perk:
-* Faction Perk:
-* Faction Perk:
+* Faction Perk: Every kill contributes to their "parts". Once they get enough they summon a monstrosity.
+* Faction Perk: They resurrect allies or enemies. 
+* Faction Perk: 
 
 ## Bunker AI Robots
 
@@ -72,3 +72,4 @@ _Ancient lifeforms on the native planet. They are very... big, or very well adap
 * Faction Perk:
 * Faction Perk:
 
+*** Notes for Ancients. Don't use conventional resources? Instead use summoning techniques, like rituals or meat offerings. Since they are ancient monsters, they probably have no structures for defense. Instead you summon ancients on the defense side that slowly creep up. They don't deal much attack when compared to the attack side. But when they die they give up meat (economy) for the attack side. Kind of like you need to sacrifice something to attack.
