@@ -3,7 +3,7 @@
 ### Bugs
 
 Hive mind, synergies. Only faction that is neutral on attack and defense. Can grow bugs to do either.
--
+
 ### Assimilators
 
 Evolve powers from killing/absorbing enemy units
