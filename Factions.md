@@ -79,6 +79,6 @@ _Ancient lifeforms on the native planet. They are very... big, or very well adap
 _Very well adapted to tech, has high disruption._
 
 ### Specializations:
-* Faction Perk:
-* Faction Perk:
+* Faction Perk: Hack enemy structures to disable or cause it to fight for you
+* Faction Perk: Stuns all enemies with EMP blast
 * Faction Perk:
