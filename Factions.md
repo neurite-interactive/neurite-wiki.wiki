@@ -16,6 +16,14 @@ The most utilitarian human faction, need neurite for the the chips and circuitry
 
 The biggest human power in the galaxy, ostensibly controlling other human factions but engaging in an uneasy power struggle. Held control
 
+## Bugs
+
+Queens/colonies native to stellar region. Have uneasy stalemate, no spaceflight to expand; when humans begin exploiting neurite, they are faced with both the need and fuel for growth. Princesses are born with ambitions of colonies in the stars. Very adaptive. Cannot be trusted. Workers/soldiers are sub-sentient and fiercely loyal to their queen/princess.
+
+## Plant/Fungus Faction
+
+Invasive species introduced by interstellar spores. Find a rich landing zone in the chaos of regional warfare, lush equatorial regions, and neurite mines.
+
 # Ancient Factions
 
 ## Titans
