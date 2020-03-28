@@ -1,84 +1,27 @@
-# All Factions
-
-## Bugs
-
-_Hive mind, generally weak but with good timing and synergy the bugs become a powerful threat._
-
-### Specializations:
-* Faction Perk: Only faction that allows for attack units to be built on defense and vice versa.
-* Faction Perk:
-* Faction Perk:
+# Modern Factions
 
 ## Assimilators
 
-_Evolve powers from killing/absorbing enemy units_
-
-### Specializations:
-* Faction Perk: Every kill contributes to their "parts". Once they get enough they summon a monstrosity.
-* Faction Perk: They resurrect allies or enemies. 
-* Faction Perk: 
-
-## Bunker AI Robots
-
-_Very powerful defenses, few strong attacking units. Has siege capabilities._
-
-### Specializations:
-* Faction Perk:
-* Faction Perk:
-* Faction Perk:
+Aggressive humans engaging in forceful assimilation both of biological parts into themselves, and neurite-laced brain shards to take over slaves. Hated and feared by other humans, especially Ascendants. Use neurite to prevent rejection of transplants.
 
 ## Ascended
 
-_Frail humanoids with energy weapons and shields, has disruption to enemy hand_
+Communal/templar faction focused on long cultivation of mental strength, view human bodies as sacred, submit to an abbot with long experience and great abilities. Splinter groups that have great wealth and aren't willing to submit to the highly communal system, or who have cast off the moral code associated and simply want to pursue power. Monks/vampire/ronin analogues. Need neurite to fuel their mental exertions; communes use a shared pool of neurite energy.
 
-### Specializations:
-* Faction Perk:
-* Faction Perk:
-* Faction Perk:
+## Cyborgs
+
+The most utilitarian human faction, need neurite for the the chips and circuitry of their augmentations. Includes upper middle class with elegant augmentations, blue collar workers with gear intended for heavy or dangerous work, and special forces military units.
 
 ## The Empire
 
-_Human shock troops, commanders boosting performance_
+The biggest human power in the galaxy, ostensibly controlling other human factions but engaging in an uneasy power struggle. Held control
 
-### Specializations:
-* Faction Perk:
-* Faction Perk:
-* Faction Perk:
+# Ancient Factions
 
 ## Titans
 
-_Silicon-based lifeforms who can join together to produce stronger golems_
 
-### Specializations:
-* Faction Perk:
-* Faction Perk:
-* Faction Perk:
 
-## Plant/Fungus Faction
+## Bunker AI Robots
 
-_Grows structures for free on at random intervals. Has spores and bacteria to weaken enemies_
-
-### Specializations:
-* Faction Perk: Randomly grow a free structure on the battlefield.
-* Faction Perk: Randomly create a virus or bacteria to spread every so often.
-* Faction Perk:
-
-## Ancients
-
-_Ancient lifeforms on the native planet. They are very... big, or very well adapted._
-
-### Specializations:
-* Faction Perk: Summon a big boi.
-* Faction Perk:
-* Faction Perk:
-
-*** Notes for Ancients. Don't use conventional resources? Instead use summoning techniques, like rituals or meat offerings. Since they are ancient monsters, they probably have no structures for defense. Instead you summon ancients on the defense side that slowly creep up. They don't deal much attack when compared to the attack side. But when they die they give up meat (economy) for the attack side. Kind of like you need to sacrifice something to attack.
-
-## Hacker/Cyborg/Androids?
-
-_Very well adapted to tech, has high disruption._
-
-### Specializations:
-* Faction Perk: Hack enemy structures to disable or cause it to fight for you
-* Faction Perk: Stuns all enemies with EMP blast
-* Faction Perk:
+Ancient AI faction that fought against Titans in a devastating galactic clash. Sacrificed their society to prevent Titans from gaining overwhelming snowball of power in the region from the neurite deposits. Reawakened by ramped activity and neurite refining in region. Their circuits don't function without it.
