@@ -14,7 +14,7 @@ The most utilitarian human faction, need neurite for the the chips and circuitry
 
 ## The Empire
 
-The biggest human power in the galaxy, ostensibly controlling other human factions but engaging in an uneasy power struggle. Held control
+The biggest human power in the galaxy, ostensibly controlling other human factions but engaging in an uneasy power struggle. Held direct control over most sources of neurite until the great neurite rush threatens their near monopoly, and scramble to preserve their rule.
 
 ## Bugs
 
@@ -28,7 +28,7 @@ Invasive species introduced by interstellar spores. Find a rich landing zone in 
 
 ## Titans
 
-
+Self-replicating, combining sub-sentient geologics that almost took over the universe before their creators, the AIs, blasted the galaxy into oblivion. Reconstituting slowly as they're discovered or come back in contact with trace amounts of neurite.
 
 ## Bunker AI Robots
 
