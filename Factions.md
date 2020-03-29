@@ -26,7 +26,7 @@ The biggest human power in the galaxy, ostensibly controlling other human factio
 
 Queens/colonies native to stellar region. Have uneasy stalemate, no spaceflight to expand; when humans begin exploiting neurite, they are faced with both the need and fuel for growth. Princesses are born with ambitions of colonies in the stars. Very adaptive. Cannot be trusted. Workers/soldiers are sub-sentient and fiercely loyal to their queen/princess.
 
-## Plant/Fungus Faction
+## Green Zenith
 
 Invasive plant/fungus species introduced by an interstellar spore. The spore landed in contact with neurite, developed into a hivemind that began colonizing other planets, but the nascent hivemind was vulnerable to attack. The majority of the new species is quickly enslaved by more established groups, while a small portion are able to develop neural protections and engage in a desperate war to free their other selves from the control of others.
 
