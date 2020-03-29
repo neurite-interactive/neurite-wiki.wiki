@@ -4,6 +4,8 @@
 
 Aggressive extremists engaging in forceful assimilation both of biological parts into themselves, and neurite-laced brain shards to take over slaves. They are hated and feared by other factions for their horrific experiments and ruthless culture, especially the Ascendants. They have a complete lack of morality and ethics with a singular goal of attaining results no matter the cost. Assimilators are considered to be the most ruthless of the factions and are tolerated by the Dominion only for their ability to produce results. This gruesome culture is shaped by their genuine belief that what they are doing will yield better results than decades of cultivation and even the most advanced tech. They require neurite to prevent rejection of transplants and new host bodies. Many Assimilators do not make it through this process as their new host bodies reject their minds. The more refined the neurite, the less of a chance of rejection.
 
+### Heros
+
 ## Ascended
 
 Communal/templar faction focused on long cultivation of mental strength, view human bodies as sacred, submit to an abbot with long experience and great abilities. Splinter groups that have great wealth and aren't willing to submit to the highly communal system, or who have cast off the moral code associated and simply want to pursue power. Monks/vampire/ronin analogues. Need neurite to fuel their mental exertions; communes use a shared pool of neurite energy.
