@@ -38,4 +38,12 @@ Self-replicating, combining sub-sentient geologics that almost took over the uni
 
 ## Bunker AI Robots
 
-Ancient AI faction that fought against Titans in a devastating galactic clash. Sacrificed their society to prevent Titans from gaining overwhelming snowball of power in the region from the neurite deposits. Reawakened by ramped activity and neurite refining in region. Their circuits don't function without it.
+An ancient AI faction that fought against the Titans in a devastating war which spread across uncountable systems for eons. Upon discovery that a Titan had stumbled upon a weapon that would swing the tide of war ultimately wiping out all AI, they were forced to activate the "World Bomb", sacrificing their society to prevent the Titans from complete dominion of the universe. Before the signal to activate the World Bomb was sent, they transmitted a bunker protocol in a last ditch attempt to preserve their knowledge to avoid the same catastrophe for future sentient beings. Because each system was controlled by a unique singularity, the AI of that system would have unique methods for dealing with the Titans it encountered, thus Bunkers of each system contained it's own unique set of schematics and logs. 
+
+### Notable Singularities (Heros)
+
+**Paragon**
+
+Paragon the singularity that set off the World Bomb. It was installed into Titan-Bane, a gigantic mechanical behemoth specialized in destroying Titans. It is one of the most neurite expensive war machines, but once deployed Titans before this construct simply melt.
+
+Reawakened by ramped activity and neurite refining in region. Their circuits don't function without it.
