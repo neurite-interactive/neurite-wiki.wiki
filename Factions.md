@@ -7,6 +7,8 @@ Aggressive extremists engaging in forceful assimilation both of biological parts
 ### Notable Members (Heros)
 
 **Thessa "Reaper" Blackfang**
+
+
 A notorious Assimilator known for the massacre on Chiron V. It is rumored that she was the one responsible for the raid of a classified military shipment of Ascendant and Bug corpse, stitching them up into an abomination that killed an entire rebel uprising in a single night.
 
 ## Ascended
