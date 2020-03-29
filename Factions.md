@@ -8,7 +8,7 @@ Aggressive extremists engaging in forceful assimilation both of biological parts
 
 **Thessa "Reaper" Blackfang**
 
-A notorious Assimilator known for the massacre on Chiron V. It is rumored that she was the one responsible for the raid of a classified military shipment of Ascendant and Bug corpses, stitching them up into an abomination that killed an entire rebel uprising in a single night. 
+A notorious Assimilator known for the massacre on Chiron V. It is rumored that she was the one responsible for the raid of a classified military shipment containing powerful Ascendant and Bug corpses, stitching them up into an abomination that killed an entire rebel uprising in a single night. 
 
 ## Ascended
 
