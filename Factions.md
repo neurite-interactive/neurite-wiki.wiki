@@ -28,7 +28,7 @@ Queens/colonies native to stellar region. Have uneasy stalemate, no spaceflight 
 
 ## Plant/Fungus Faction
 
-Invasive species introduced by interstellar spores. Find a rich landing zone in the chaos of regional warfare, lush equatorial regions, and neurite mines.
+Invasive plant/fungus species introduced by an interstellar spore. The spore landed in contact with neurite, developed into a hivemind that began colonizing other planets, but the nascent hivemind was vulnerable to attack. The majority of the new species is quickly enslaved by more established groups, while a small portion are able to develop neural protections and engage in a desperate war to free their other selves from the control of others.
 
 # Ancient Factions
 
