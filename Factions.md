@@ -10,7 +10,7 @@ Aggressive extremists engaging in forceful assimilation both of biological parts
 
 A notorious Assimilator known for the massacre on Chiron V. It is rumored that she was the one responsible for the raid of a classified military shipment containing powerful Ascendant and Bug corpses, stitching them up into an abomination that killed an entire rebel uprising in a single night. 
 
-## Ascended
+## The Seekers
 
 Communal/templar faction focused on long cultivation of mental strength, view human bodies as sacred, submit to an abbot with long experience and great abilities. Splinter groups that have great wealth and aren't willing to submit to the highly communal system, or who have cast off the moral code associated and simply want to pursue power. Monks/vampire/ronin analogues. Need neurite to fuel their mental exertions; communes use a shared pool of neurite energy.
 
@@ -36,7 +36,7 @@ Invasive plant/fungus species introduced by an interstellar spore. The spore lan
 
 Self-replicating, combining sub-sentient geologics that almost took over the universe before their creators, the AIs, blasted the galaxy into oblivion. Reconstituting slowly as they're discovered or come back in contact with trace amounts of neurite.
 
-## Bunker AI Robots
+## The Ascended
 
 An ancient AI faction that fought against the Titans in a devastating war which spread across uncountable systems for eons. Upon discovery that a Titan had stumbled upon a weapon that would swing the tide of war ultimately wiping out all AI, they were forced to activate the "World Bomb", sacrificing their society to prevent the Titans from complete dominion of the universe. Before the signal to activate the World Bomb was sent, they transmitted a bunker protocol in a last ditch attempt to preserve their knowledge to avoid the same catastrophe for future sentient beings. Because each system was controlled by a unique singularity, the AI of that system would have unique methods for dealing with the Titans it encountered, thus Bunkers of each system contained it's own unique set of schematics and logs. Recently, the AI has been reawakened by a Dominion neurite transport ship being destroyed. With a lack of resources to rebuild to it's former glory, the AI must find alternative ways to deal with the new Titan threat. 
 
