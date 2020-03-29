@@ -1,6 +1,6 @@
 # Modern Factions
 
-## Assimilators
+## The Assimilators
 
 Aggressive extremists engaging in forceful assimilation both of biological parts into themselves, and neurite-laced brain shards to take over slaves. They are hated and feared by other factions for their horrific experiments and ruthless culture, especially the Seekers. They have a complete lack of morality and ethics with a singular goal of attaining results no matter the cost. Assimilators are considered to be the most ruthless of the factions and are tolerated by the Dominion only for their ability to produce results. This gruesome culture is shaped by their genuine belief that what they are doing will yield better results than decades of cultivation and even the most advanced tech. They require neurite to prevent rejection of transplants and new host bodies. Many Assimilators do not make it through this process as their new host bodies reject their minds. Each time they assimilate, they lose a piece of their former self in the process. The more refined the neurite, the less of a chance of rejection and the less their former selves are chipped away. 
 
@@ -22,8 +22,7 @@ The most utilitarian human faction, need neurite for the the chips and circuitry
 
 The biggest human power in the galaxy, ostensibly controlling other human factions but engaging in an uneasy power struggle. Held direct control over most sources of neurite until the great neurite rush threatens their near monopoly, and scramble to preserve their rule.
 
-## Bugs
-
+## Eternal Swarm
 Queens/colonies native to stellar region. Have uneasy stalemate, no spaceflight to expand; when humans begin exploiting neurite, they are faced with both the need and fuel for growth. Princesses are born with ambitions of colonies in the stars. Very adaptive. Cannot be trusted. Workers/soldiers are sub-sentient and fiercely loyal to their queen/princess.
 
 ## Verdant Tide
@@ -32,7 +31,7 @@ Invasive plant/fungus species introduced by an interstellar spore. The spore lan
 
 # Ancient Factions
 
-## Titans
+## The Titans
 
 Self-replicating, combining sub-sentient geologics that almost took over the universe before their creators, the AIs, blasted the galaxy into oblivion. Reconstituting slowly as they're discovered or come back in contact with trace amounts of neurite.
 
