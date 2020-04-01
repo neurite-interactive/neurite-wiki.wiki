@@ -14,6 +14,9 @@ A notorious Assimilator known for the massacre on Chiron V. It is rumored that s
 
 Communal/templar faction focused on long cultivation of mental strength, view human bodies as sacred, submit to an abbot with long experience and great abilities. Splinter groups that have great wealth and aren't willing to submit to the highly communal system, or who have cast off the moral code associated and simply want to pursue power. Monks/vampire/ronin analogues. Need neurite to fuel their mental exertions; communes use a shared pool of neurite energy.
 
+Ritualistic/Religious faction that is split between two groups. One strictly abiding by tradition and focused on the long cultivation of mental strength. They view the body as sacred. The other, a splinter group, amassing great wealth no longer chained by the laws of the communal group simply pursue wealth or power. Splinter groups often sell their mercenaries to the highest bidder. Both groups are polytheistic, and choose an entity to sign a pact with during their apprenticeship which bestows upon them a plethora of powers such as psychic abilities, telekinesis, elemental destruction, etc. Communal groups are typically are found wearing traditional hooded garlands and cloaks, mixed with high tech focuses in the form of accessories (bracelets, necklaces, pauldrons, etc) to enhance their abilities. Both groups require neurite to fuel their mental exertions; communes draw power from a shared pool of neurite energy.
+
+
 ## Cyborgs
 
 The most utilitarian human faction, need neurite for the the chips and circuitry of their augmentations. Includes upper middle class with elegant augmentations, blue collar workers with gear intended for heavy or dangerous work, and special forces military units.
