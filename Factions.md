@@ -4,7 +4,7 @@
 
 Aggressive extremists engaging in forceful assimilation both of biological parts into themselves, and neurite-laced brain shards to take over slaves. They are hated and feared by other factions for their horrific experiments and ruthless culture, especially the Seekers. They have a complete lack of morality and ethics with a singular goal of attaining results no matter the cost. Assimilators are considered to be the most ruthless of the factions and are tolerated by the Dominion only for their ability to produce results. This gruesome culture is shaped by their genuine belief that what they are doing will yield better results than decades of cultivation and even the most advanced tech. They require neurite to prevent rejection of transplants and new host bodies. Many Assimilators do not make it through this process as their new host bodies reject their minds. Each time they assimilate, they lose a piece of their former self in the process. The more refined the neurite, the less of a chance of rejection and the less their former selves are chipped away. 
 
-### Notable Members (Heros)
+### Notable Members (Heroes)
 
 **Thessa Blackfang**
 
@@ -19,7 +19,7 @@ Ritualistic/Religious faction that is split between two groups. One strictly abi
 
 ## Cyborgs
 
-The most utilitarian human faction, need neurite for the the chips and circuitry of their augmentations. Includes upper middle class with elegant augmentations, blue collar workers with gear intended for heavy or dangerous work, and special forces military units.
+A Mega-corporation that holds a monopoly over the weapons industry. They provide the Dominion with cutting edge armaments, cybernetic enhancements, and exoskeletons. They are a strong contender for neurite which they require to manufacture their products. Because of their wealth and foothold in the market, they were able to amass their own privatized army that can stand it's ground against a nation during an all out war. This private military force is being leased out to the Dominion as a police task force keeping it's citizens safe. 
 
 ## The Dominion 
 
@@ -30,7 +30,10 @@ Queens/colonies native to stellar region. Have uneasy stalemate, no spaceflight 
 
 ## Verdant Tide
 
-Invasive plant/fungus species introduced by an interstellar spore. The spore landed in contact with neurite, developed into a hivemind that began colonizing other planets, but the nascent hivemind was vulnerable to attack. The majority of the new species is quickly enslaved by more established groups, while a small portion are able to develop neural protections and engage in a desperate war to free their other selves from the control of others.
+A non-intelligent plant/fungus species that has radically transformed upon contact with neurite. From what was once passive vegetation native to Example Planet, this species of plants has rapidly evolved into a hive-mind like infestation comprised of deadly and strikingly adaptive flora. Once they infected a planet, they quickly overwhelm and consume all things in it's path scouring the planet for neurite analogous to a ravenous predator. Only when there is no longer an inch of land to be left to be uncovered will they start to germinate in which they start by growing tall structures that blindly launch resilient spores into all directions of space when fully mature. Because this species has only recently been introduced to neurocite, it still has a rather undeveloped nervous system which has been quickly taken advantage up by the other factions. Though the majority of this new species has been promptly enslaved upon discovery, a small portion of this newly developed plant species has evolved a resistance to the mind-control techniques of the other factions. This new strain of plants are called the Verdant Tide.
+
+Observations:
+Even when two entirely different strains from different planets converge, they immediately develop synergy with one another as if they were one all along.
 
 # Ancient Factions
 
