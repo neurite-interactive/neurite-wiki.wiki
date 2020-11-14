@@ -8,4 +8,4 @@
 
 [Cards](https://github.com/neurite-interactive/neurite-wiki/wiki/Thrones-Cards)
 
-[Game Progression](https://github.com/neurite-interactive/neurite-wiki/wiki/Thrones-Game-Progression)
+[Game Progression](./Thrones-Game-Progression)
