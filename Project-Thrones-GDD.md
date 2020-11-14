@@ -2,7 +2,7 @@
 
 ## Mechanics
 
-[Core Gameplay](./Thrones_Gameplay)
+[Core Gameplay](./Thrones-Gameplay)
 
 [Factions](./Factions)
 
