@@ -2,10 +2,10 @@
 
 ## Mechanics
 
-[Core Gameplay](https://github.com/neurite-interactive/neurite-wiki/wiki/Thrones_Gameplay)
+[Core Gameplay](./Thrones_Gameplay)
 
-[Factions](https://github.com/neurite-interactive/neurite-wiki/wiki/Factions)
+[Factions](./Factions)
 
-[Cards](https://github.com/neurite-interactive/neurite-wiki/wiki/Thrones-Cards)
+[Cards](./Thrones-Cards)
 
 [Game Progression](./Thrones-Game-Progression)
