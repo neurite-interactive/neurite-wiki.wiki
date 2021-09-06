@@ -33,7 +33,7 @@ Reds, Oranges, and Yellows. The sun is bright.
 Foreground and background Sandstorms on a timer that heavily obstructs the players vision. Heat waves that warp vision.
 ### Interactables
 Some areas are sinkholes and slow anything that passes by. But these sinkholes need to be discovered. Treasures can also be discovered by the interact button. They give lots of neurite.
-# Abandoned City  
+# Abandoned City (One of Dominions important mining/research cities)  
 ### Permutations
 Sunlight shining through building windows and from above. Dry and dusty. (Day time)
 
