@@ -25,6 +25,30 @@ A Mega-corporation that holds a monopoly over the weapons industry. They provide
 
 The biggest human power in the galaxy, ostensibly controlling other human factions but engaging in an uneasy power struggle. Held direct control over most sources of neurite until the great neurite rush threatens their near monopoly, and scramble to preserve their rule.
 
+
+Random notes:
+Ongoing food shortage and people can put food in their stomachs because they will feed you in the military. Theres a conspiracy that this is an artificially created phenomena to keep the current culture going where the higher ranked members are purposely creating more humans and not enough food replicators to keep a system like this going. The rebels are trying to expose this and overtake them.
+Higher ranks have propaganda to blame it on the rebels
+the general population does not know the truth and supports the government
+the rebels come off as fringe conspirists while they are trying to prove the truth of the matter
+General population is just like this is how it is and I gotta feed my family so I just be a good citizen and do what I'm told in these rough times.
+This is not a surveillance state and they rule not by fear of the government but of fear of others making them more and more xenophobic
+Big brother government propoganda that is fighting outside forces trying to invade and they are protecting the people. No harsh punishments
+Rebels have underworld connections (Mercs, which would be comprised of all sorts of factions except plants)
+Would also explain their strong underworld connections to stay one step ahead of being killed
+I think I should have a split in the rebels. One just out for themselves, and another to expose the truth
+
+**High Command Officer (Placeholder name)**
+
+Has access to the dominion fleet of super carriers can rain hell down on enemies and call down orbital strikes. Basically delete bosses.
+
+
+**Rebel Leader (Placeholder name)**
+
+Has access to the underground black market. Can call in mercenaries to the fight (Multipurpose, jack of all trades master of none).
+
+
+
 ## Eternal Swarm
 Queens/colonies native to stellar region. Have uneasy stalemate, no spaceflight to expand; when humans begin exploiting neurite, they are faced with both the need and fuel for growth. Princesses are born with ambitions of colonies in the stars. Very adaptive. Cannot be trusted. Workers/soldiers are sub-sentient and fiercely loyal to their queen/princess.
 
@@ -58,6 +82,9 @@ Rift Support abilities: Global all enemies gain a movement speed debuff and a do
 ## The Titans
 
 Self-replicating, combining sub-sentient geologics that almost took over the universe before their creators, the AIs, blasted the galaxy into oblivion. Reconstituting slowly as they're discovered or come back in contact with trace amounts of neurite.
+
+Notes:
+4 legged quadraped so big you just see the legs on the screen move around?
 
 ## The Ascended
 
