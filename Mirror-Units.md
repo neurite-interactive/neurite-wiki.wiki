@@ -46,6 +46,7 @@ Swarm and lots of combination melee
 Evolving? Starts off as 1 generic guy. Everytime he dies, depending on what he dies to (Most damage taken from a source) he will adapt to that damage. Art will be pretty cool for this one. Since we will have different damage sources dictating what art path he will go down.
 ## Titans 
 Few units but Big???
+Could have them as a final boss wave.
 # Player Units
 ## Plants
 Grow shit for free? (You plant seeds down that grow the base structure for free. Upgrades cost money?)
