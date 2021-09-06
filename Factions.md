@@ -30,10 +30,22 @@ Queens/colonies native to stellar region. Have uneasy stalemate, no spaceflight 
 
 ## Verdant Tide
 
-A non-intelligent plant/fungus species that has radically transformed upon contact with neurite. From what was once passive vegetation native to Example Planet, this species of plants has rapidly evolved into a hive-mind like infestation comprised of deadly and strikingly adaptive flora. Once they infected a planet, they quickly overwhelm and consume all things in it's path scouring the planet for neurite analogous to a ravenous predator. Only when there is no longer an inch of land to be left to be uncovered will they start to germinate in which they start by growing tall structures that blindly launch resilient spores into all directions of space when fully mature. Because this species has only recently been introduced to neurocite, it still has a rather undeveloped nervous system which has been quickly taken advantage up by the other factions. Though the majority of this new species has been promptly enslaved upon discovery, a small portion of this newly developed plant species has evolved a resistance to the mind-control techniques of the other factions. This new strain of plants are called the Verdant Tide.
+A non-intelligent plant/fungus species that has radically transformed upon contact with neurite. From what was once passive vegetation native to Example Planet, this species of plants has rapidly evolved into a hive-mind like infestation comprised of deadly and strikingly adaptive flora. Once they infected a planet, they quickly overwhelm and consume all things in it's path scouring the planet for neurite analogous to a ravenous predator. Only when there is no longer an inch of land left to be uncovered will they start to germinate in which they start by growing tall structures that blindly launch resilient spores into all directions of space when fully mature. Because this species has only recently been introduced to neurocite, it still has a rather undeveloped nervous system which has been quickly taken advantage up by the other factions. Though the majority of this new species has been promptly enslaved upon discovery, a small portion of this newly developed plant species has evolved a resistance to the mind-control techniques of the other factions. This new strain of plants are called the Verdant Tide.
 
 Observations:
 Even when two entirely different strains from different planets converge, they immediately develop synergy with one another as if they were one all along.
+
+Heroes:
+
+**Blob Dude (Placeholder name)**
+All about Symbiosis. An amorphous blob of gooey green mass that pulls itself from location to location with tendrils. This hero is weak on it's own but is able to pull itself into structures to boost their effectiveness. Can climb into traps, towers, walls, and the main base.
+
+**Mother Nature Plant (Placeholder name)**
+Essentially mother nature incarnate all in a humanoid plant biomass. She is focused on taking care of her "babies" (all of the plant neurite creations). Has a lot of regenerative overtime abilities and thorns buffs for units or structures. This hero is a spellcaster/ranged type.
+
+**Infector Plant (Placeholder name)**
+Only cares to infect things. Does poison damage over time and infects enemies giving temporary mind control. 
+
 
 # Ancient Factions
 
