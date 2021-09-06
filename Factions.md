@@ -34,18 +34,24 @@ A non-intelligent plant/fungus species that has radically transformed upon conta
 
 Observations:
 Even when two entirely different strains from different planets converge, they immediately develop synergy with one another as if they were one all along.
+Plants cannot communicate with others but can make gestures. Seekers can read their minds. They are the only ones that know that the Plants think they are doing this universe a service because they are trying to prepare for the Titans and they believe that their race is the only race able to take them on.
 
 Heroes:
 
 **Blob Dude (Placeholder name)**
 All about Symbiosis. An amorphous blob of gooey green mass that pulls itself from location to location with tendrils. This hero is weak on it's own but is able to pull itself into structures to boost their effectiveness. Can climb into traps, towers, walls, and the main base.
 
+Rift Support abilities: Send several care package pods that give resources? Grows into traps/towers/walls?
+
 **Mother Nature Plant (Placeholder name)**
 Essentially mother nature incarnate all in a humanoid plant biomass. She is focused on taking care of her "babies" (all of the plant neurite creations). Has a lot of regenerative overtime abilities and thorns buffs for units or structures. This hero is a spellcaster/ranged type.
+
+Rift Support abilities: Global all allies gain healing spores regening hp
 
 **Infector Plant (Placeholder name)**
 Only cares to infect things. Does poison damage over time and infects enemies giving temporary mind control. 
 
+Rift Support abilities: Global all enemies gain a movement speed debuff and a dot for x seconds
 
 # Ancient Factions
 
