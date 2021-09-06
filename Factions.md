@@ -85,6 +85,8 @@ Self-replicating, combining sub-sentient geologics that almost took over the uni
 
 Notes:
 4 legged quadraped so big you just see the legs on the screen move around?
+have alien language for all the buildings and units etc for titan or ascended and as you level up it starts to clear.
+
 
 ## The Ascended
 
