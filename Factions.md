@@ -23,6 +23,8 @@ Where a Cyborg Sniper might integrate a rifle into his arm using Neurite to mana
 **Teleportation guy**
 * Uses melee weapon
 * Self-Mobility -- blink frequently, planeswalk legendary ability
+** Can choose whether to planeswalk to his teammate's side or stay on his own, gaining damage resist, increased damage, and faster cooldowns.
+** A upgrade to blink causes entry/exit damage
 * Object-Mobility -- remove/reflect bullets
 
 **Psychic guy**
