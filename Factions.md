@@ -18,6 +18,19 @@ Ritualistic/Religious faction that is split between two groups. One strictly abi
 
 Proponents of the Seekers argue that no other faction of Neurite users gets as much value from Neurite alone. Their detractors reply that perhaps no one else limits their starting point so much to require that efficiency. Either way, it is certain that the Seekers are the purest Neuritic humans. Rather than using Neurite to produce external transformations or harness technology, the Seekers adhere to the mantra of "mind over body". Through intense, Neurite-fueled training, Seeker adepts gain the ability to shape their own nervous systems through a process called Weaving. Novices and adepts with either few resources or low aptitude may limit themselves to simple Weaves that require little Neurite to maintain and use, preferring only to gain sharper instincts and faster reflexes. Seeker Masters, in contrast, pursue the very limits of the Human form and may pour priceless amounts of Neurite into the upkeep and use of their Weaves in exchange for seemingly supernatural abilities like psychic attacks, mental bonds, Neuritic beams, and gate-less teleportation.
 
+Where a Cyborg Sniper might integrate a rifle into his arm using Neurite to manage the interface, a Seeker Sniper would use a normal weapon, but weave skills for steady aim (by compensating for muscle shake), instinctual aim, or lightning-fast reloads.
+
+**Teleportation guy**
+* Self-Mobility -- blink frequently, planeswalk legendary ability
+* Object-Mobility -- remove/reflect bullets
+
+**Psychic guy**
+* Confuse or mind-control enemies
+
+**Beam guy**
+* Can shoot beams of energy out of his hands
+* Can create solidified energy shields
+
 
 ## Cyborgs
 
