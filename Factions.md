@@ -21,6 +21,7 @@ Proponents of the Seekers argue that no other faction of Neurite users gets as m
 Where a Cyborg Sniper might integrate a rifle into his arm using Neurite to manage the interface, a Seeker Sniper would use a normal weapon, but weave skills for steady aim (by compensating for muscle shake), instinctual aim, or lightning-fast reloads.
 
 **Teleportation guy**
+* Uses melee weapon
 * Self-Mobility -- blink frequently, planeswalk legendary ability
 * Object-Mobility -- remove/reflect bullets
 
